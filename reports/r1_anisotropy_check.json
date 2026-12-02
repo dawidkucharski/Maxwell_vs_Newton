@@ -1,0 +1,238 @@
+{
+ "design": {
+  "seeds": [
+   100,
+   129
+  ],
+  "n": 30,
+  "estimator": "pipeline/block5_discovery_engine.py"
+ },
+ "records": [
+  {
+   "seed": 100,
+   "stylus_pipeline": 0.00476784441432516,
+   "optical_pipeline": 0.0024443115667050733,
+   "stylus_tip_only": 0.008113035141049697,
+   "identity_plus_noise": 0.0004261496017918395
+  },
+  {
+   "seed": 101,
+   "stylus_pipeline": 0.012122036835226882,
+   "optical_pipeline": 0.0006136489069573472,
+   "stylus_tip_only": 0.007335442117067196,
+   "identity_plus_noise": 0.0004684549990851885
+  },
+  {
+   "seed": 102,
+   "stylus_pipeline": 0.005221922933317708,
+   "optical_pipeline": 0.0006545307131667479,
+   "stylus_tip_only": 0.007046126232606324,
+   "identity_plus_noise": 8.908051220739714e-05
+  },
+  {
+   "seed": 103,
+   "stylus_pipeline": 0.008761760268897792,
+   "optical_pipeline": 0.0012109090156620823,
+   "stylus_tip_only": 0.006094901588590455,
+   "identity_plus_noise": 0.00045349572602468345
+  },
+  {
+   "seed": 104,
+   "stylus_pipeline": 0.01267762507603996,
+   "optical_pipeline": 0.001580193198422994,
+   "stylus_tip_only": 0.006316794050274784,
+   "identity_plus_noise": 0.00012649513904672833
+  },
+  {
+   "seed": 105,
+   "stylus_pipeline": 0.006767632971611795,
+   "optical_pipeline": 0.0005676199458080535,
+   "stylus_tip_only": 0.007227237788728695,
+   "identity_plus_noise": 0.00030328781962249613
+  },
+  {
+   "seed": 106,
+   "stylus_pipeline": 0.009194781024745465,
+   "optical_pipeline": 0.0014541356372552575,
+   "stylus_tip_only": 0.00781835751194804,
+   "identity_plus_noise": 0.00019637701408119134
+  },
+  {
+   "seed": 107,
+   "stylus_pipeline": 0.007291955224104623,
+   "optical_pipeline": 0.002026123278141356,
+   "stylus_tip_only": 0.003758388785405644,
+   "identity_plus_noise": 0.00023377015453035206
+  },
+  {
+   "seed": 108,
+   "stylus_pipeline": 0.006035509705982376,
+   "optical_pipeline": 0.0006544928789227097,
+   "stylus_tip_only": 0.0030417956709923896,
+   "identity_plus_noise": 7.986647262513347e-05
+  },
+  {
+   "seed": 109,
+   "stylus_pipeline": 0.011584260910691545,
+   "optical_pipeline": 0.0007642965441349668,
+   "stylus_tip_only": 0.00478641366674351,
+   "identity_plus_noise": 0.00012433254679468432
+  },
+  {
+   "seed": 110,
+   "stylus_pipeline": 0.006703828179547597,
+   "optical_pipeline": 0.0009341960415121731,
+   "stylus_tip_only": 0.0019423671762851021,
+   "identity_plus_noise": 0.00025175575537694035
+  },
+  {
+   "seed": 111,
+   "stylus_pipeline": 0.009148529093347959,
+   "optical_pipeline": 0.0018078355783450527,
+   "stylus_tip_only": 0.0057520156284302775,
+   "identity_plus_noise": 0.00035046873596222876
+  },
+  {
+   "seed": 112,
+   "stylus_pipeline": 0.008615084700140092,
+   "optical_pipeline": 0.0015850677963947255,
+   "stylus_tip_only": 0.009877389763049546,
+   "identity_plus_noise": 8.861094487119156e-05
+  },
+  {
+   "seed": 113,
+   "stylus_pipeline": 0.011326905548008033,
+   "optical_pipeline": 0.001067496796817667,
+   "stylus_tip_only": 0.0055559119500637535,
+   "identity_plus_noise": 8.494423557885776e-05
+  },
+  {
+   "seed": 114,
+   "stylus_pipeline": 0.009550960714927323,
+   "optical_pipeline": 0.0024132563539858345,
+   "stylus_tip_only": 0.009632883667569826,
+   "identity_plus_noise": 0.00016570598469351318
+  },
+  {
+   "seed": 115,
+   "stylus_pipeline": 0.005106559579450991,
+   "optical_pipeline": 0.0008072740209471726,
+   "stylus_tip_only": 0.011114237842942642,
+   "identity_plus_noise": 0.00031119194838899467
+  },
+  {
+   "seed": 116,
+   "stylus_pipeline": 0.014533288121769388,
+   "optical_pipeline": 0.0011356033790546948,
+   "stylus_tip_only": 0.008162302022259824,
+   "identity_plus_noise": 0.0002583506967200551
+  },
+  {
+   "seed": 117,
+   "stylus_pipeline": 0.0036216623197123103,
+   "optical_pipeline": 0.0002931419781464539,
+   "stylus_tip_only": 0.005552309217404185,
+   "identity_plus_noise": 0.00012833052132316377
+  },
+  {
+   "seed": 118,
+   "stylus_pipeline": 0.010724540774861239,
+   "optical_pipeline": 0.0016445335841004003,
+   "stylus_tip_only": 0.00780096419246781,
+   "identity_plus_noise": 0.00013044421190328129
+  },
+  {
+   "seed": 119,
+   "stylus_pipeline": 0.01784750188313508,
+   "optical_pipeline": 0.0015893064503125249,
+   "stylus_tip_only": 0.006345168992948795,
+   "identity_plus_noise": 0.00010317615348349087
+  },
+  {
+   "seed": 120,
+   "stylus_pipeline": 0.008389691167406151,
+   "optical_pipeline": 0.0014210993734203585,
+   "stylus_tip_only": 0.010172060829454101,
+   "identity_plus_noise": 0.00018601273408629912
+  },
+  {
+   "seed": 121,
+   "stylus_pipeline": 0.011275868690485096,
+   "optical_pipeline": 0.001773692144153757,
+   "stylus_tip_only": 0.006319018163859803,
+   "identity_plus_noise": 0.00010450269573863471
+  },
+  {
+   "seed": 122,
+   "stylus_pipeline": 0.012793164854299951,
+   "optical_pipeline": 0.001415773827290188,
+   "stylus_tip_only": 0.010523590429191768,
+   "identity_plus_noise": 9.418258276112508e-05
+  },
+  {
+   "seed": 123,
+   "stylus_pipeline": 0.006015830933702273,
+   "optical_pipeline": 0.0015857483619775494,
+   "stylus_tip_only": 0.00490754231896438,
+   "identity_plus_noise": 0.00014478035528840954
+  },
+  {
+   "seed": 124,
+   "stylus_pipeline": 0.01489855289235358,
+   "optical_pipeline": 0.002246746591389786,
+   "stylus_tip_only": 0.013571619691022482,
+   "identity_plus_noise": 0.0003121834242113775
+  },
+  {
+   "seed": 125,
+   "stylus_pipeline": 0.017589148965981637,
+   "optical_pipeline": 0.001016343716967832,
+   "stylus_tip_only": 0.009447517091716148,
+   "identity_plus_noise": 0.00017383603484482233
+  },
+  {
+   "seed": 126,
+   "stylus_pipeline": 0.013536565196167544,
+   "optical_pipeline": 0.00019101220104778541,
+   "stylus_tip_only": 0.005183681230123007,
+   "identity_plus_noise": 0.0003308706255063313
+  },
+  {
+   "seed": 127,
+   "stylus_pipeline": 0.004809698078552636,
+   "optical_pipeline": 0.001096019947010007,
+   "stylus_tip_only": 0.004460294337533369,
+   "identity_plus_noise": 7.481325819713945e-05
+  },
+  {
+   "seed": 128,
+   "stylus_pipeline": 0.0063973707552175026,
+   "optical_pipeline": 0.0009613170616463722,
+   "stylus_tip_only": 0.0037438201634795343,
+   "identity_plus_noise": 0.000274498438466417
+  },
+  {
+   "seed": 129,
+   "stylus_pipeline": 0.0092628930939703,
+   "optical_pipeline": 0.0013641702519855468,
+   "stylus_tip_only": 0.007551422396845339,
+   "identity_plus_noise": 7.410849956420911e-05
+  }
+ ],
+ "stylus_pipeline": {
+  "mean": 0.009552432496932666,
+  "sd": 0.003802327458571886
+ },
+ "stylus_tip_only": {
+  "mean": 0.00697182032196728,
+  "sd": 0.002609284371790366
+ },
+ "identity_plus_noise": {
+  "mean": 0.0002048025940925392,
+  "sd": 0.00011959030487846438
+ },
+ "optical_pipeline": {
+  "mean": 0.0012773299047227492,
+  "sd": 0.000587594658757256
+ }
+}

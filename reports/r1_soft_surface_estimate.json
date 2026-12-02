@@ -1,0 +1,197 @@
+{
+ "tip": {
+  "radius_um": 2.0,
+  "E_GPa": 1141.0,
+  "nu": 0.07
+ },
+ "sigma_nm": 50.0,
+ "cases": [
+  {
+   "material": "steel",
+   "E_GPa": 200.0,
+   "nu": 0.3,
+   "force_mN": 1.0,
+   "E_star_GPa": 184.42937615672457,
+   "contact_radius_nm": 201.10385107355089,
+   "indentation_nm": 20.22137945830647,
+   "mean_pressure_GPa": 7.870627393153351,
+   "indentation_over_sigma": 0.40442758916612936,
+   "small_contact": true
+  },
+  {
+   "material": "steel",
+   "E_GPa": 200.0,
+   "nu": 0.3,
+   "force_mN": 0.1,
+   "E_star_GPa": 184.42937615672457,
+   "contact_radius_nm": 93.3441389539521,
+   "indentation_nm": 4.356564138527359,
+   "mean_pressure_GPa": 3.6532216221587457,
+   "indentation_over_sigma": 0.08713128277054717,
+   "small_contact": true
+  },
+  {
+   "material": "steel",
+   "E_GPa": 200.0,
+   "nu": 0.3,
+   "force_mN": 0.01,
+   "E_star_GPa": 184.42937615672457,
+   "contact_radius_nm": 43.32651130518637,
+   "indentation_nm": 0.9385932909392212,
+   "mean_pressure_GPa": 1.6956752688124794,
+   "indentation_over_sigma": 0.018771865818784424,
+   "small_contact": true
+  },
+  {
+   "material": "aluminium alloy",
+   "E_GPa": 70.0,
+   "nu": 0.33,
+   "force_mN": 1.0,
+   "E_star_GPa": 73.51789912777231,
+   "contact_radius_nm": 273.25370363423605,
+   "indentation_nm": 37.33379327491346,
+   "mean_pressure_GPa": 4.263026312915273,
+   "indentation_over_sigma": 0.7466758654982693,
+   "small_contact": true
+  },
+  {
+   "material": "aluminium alloy",
+   "E_GPa": 70.0,
+   "nu": 0.33,
+   "force_mN": 0.1,
+   "E_star_GPa": 73.51789912777231,
+   "contact_radius_nm": 126.83313395320057,
+   "indentation_nm": 8.04332193419526,
+   "mean_pressure_GPa": 1.978721533142499,
+   "indentation_over_sigma": 0.1608664386839052,
+   "small_contact": true
+  },
+  {
+   "material": "aluminium alloy",
+   "E_GPa": 70.0,
+   "nu": 0.33,
+   "force_mN": 0.01,
+   "E_star_GPa": 73.51789912777231,
+   "contact_radius_nm": 58.87072582892897,
+   "indentation_nm": 1.7328811798124621,
+   "mean_pressure_GPa": 0.9184411773063378,
+   "indentation_over_sigma": 0.03465762359624924,
+   "small_contact": true
+  },
+  {
+   "material": "glassy polymer",
+   "E_GPa": 3.0,
+   "nu": 0.35,
+   "force_mN": 1.0,
+   "E_star_GPa": 3.408640081066483,
+   "contact_radius_nm": 760.6240226693147,
+   "indentation_nm": 289.2744519308251,
+   "mean_pressure_GPa": 0.5501866550246008,
+   "indentation_over_sigma": 5.785489038616502,
+   "small_contact": false
+  },
+  {
+   "material": "glassy polymer",
+   "E_GPa": 3.0,
+   "nu": 0.35,
+   "force_mN": 0.1,
+   "E_star_GPa": 3.408640081066483,
+   "contact_radius_nm": 353.05039701995247,
+   "indentation_nm": 62.322291417973034,
+   "mean_pressure_GPa": 0.2553740234364953,
+   "indentation_over_sigma": 1.2464458283594606,
+   "small_contact": true
+  },
+  {
+   "material": "glassy polymer",
+   "E_GPa": 3.0,
+   "nu": 0.35,
+   "force_mN": 0.01,
+   "E_star_GPa": 3.408640081066483,
+   "contact_radius_nm": 163.87147805103697,
+   "indentation_nm": 13.426930659315746,
+   "mean_pressure_GPa": 0.11853412155776047,
+   "indentation_over_sigma": 0.26853861318631495,
+   "small_contact": true
+  },
+  {
+   "material": "soft polymer",
+   "E_GPa": 0.3,
+   "nu": 0.4,
+   "force_mN": 1.0,
+   "E_star_GPa": 0.35703165074631976,
+   "contact_radius_nm": 1613.5961428090222,
+   "indentation_nm": 1301.8462560440773,
+   "mean_pressure_GPa": 0.12225325559987381,
+   "indentation_over_sigma": 26.03692512088155,
+   "small_contact": false
+  },
+  {
+   "material": "soft polymer",
+   "E_GPa": 0.3,
+   "nu": 0.4,
+   "force_mN": 0.1,
+   "E_star_GPa": 0.35703165074631976,
+   "contact_radius_nm": 748.9649838423009,
+   "indentation_nm": 280.47427351094905,
+   "mean_pressure_GPa": 0.05674493460651832,
+   "indentation_over_sigma": 5.6094854702189805,
+   "small_contact": false
+  },
+  {
+   "material": "soft polymer",
+   "E_GPa": 0.3,
+   "nu": 0.4,
+   "force_mN": 0.01,
+   "E_star_GPa": 0.35703165074631976,
+   "contact_radius_nm": 347.63875057693997,
+   "indentation_nm": 60.426350451347936,
+   "mean_pressure_GPa": 0.026338665483370275,
+   "indentation_over_sigma": 1.2085270090269589,
+   "small_contact": true
+  },
+  {
+   "material": "elastomer",
+   "E_GPa": 0.002,
+   "nu": 0.5,
+   "force_mN": 1.0,
+   "E_star_GPa": 0.002666660464869813,
+   "contact_radius_nm": 8254.824521584627,
+   "indentation_nm": 34071.06394107743,
+   "mean_pressure_GPa": 0.004671264254240438,
+   "indentation_over_sigma": 681.4212788215486,
+   "small_contact": false
+  },
+  {
+   "material": "elastomer",
+   "E_GPa": 0.002,
+   "nu": 0.5,
+   "force_mN": 0.1,
+   "E_star_GPa": 0.002666660464869813,
+   "contact_radius_nm": 3831.550132282015,
+   "indentation_nm": 7340.388208095164,
+   "mean_pressure_GPa": 0.0021682088001336946,
+   "indentation_over_sigma": 146.8077641619033,
+   "small_contact": false
+  },
+  {
+   "material": "elastomer",
+   "E_GPa": 0.002,
+   "nu": 0.5,
+   "force_mN": 0.01,
+   "E_star_GPa": 0.002666660464869813,
+   "contact_radius_nm": 1778.4480309427768,
+   "indentation_nm": 1581.4386993821201,
+   "mean_pressure_GPa": 0.0010063933755641518,
+   "indentation_over_sigma": 31.628773987642404,
+   "small_contact": false
+  }
+ ],
+ "force_uN_for_indentation_of_0p1_sigma": {
+  "steel": 122.95291743781638,
+  "aluminium alloy": 49.0119327518482,
+  "glassy polymer": 2.2724267207109885,
+  "soft polymer": 0.2380211004975465,
+  "elastomer": 0.0017777736432465418
+ }
+}

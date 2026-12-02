@@ -1,0 +1,394 @@
+{
+ "samples": [
+  {
+   "sample": "080nm_50x",
+   "bpra_cell_size_nm": 80.0,
+   "NA": 0.55,
+   "sampling_um": 0.17305188287690834,
+   "wavelength_in_file_um": 0.6516859078713051,
+   "wavelength_assumed_by_dataset_authors_um": 0.55,
+   "bpra_inherent_psd_drop_at_cutoff_db": -1.2009776618618693,
+   "nominal_lambda_0.55": {
+    "cutoff_per_um": 2.0,
+    "cutoff_per_mm": 2000.0,
+    "lambda_equivalent_um": 0.55,
+    "noise_floor_nm2um2": 0.0012446565301655838,
+    "passband_upper_limit_per_um": 1.9156104775571594,
+    "passband_fraction_of_cutoff": 0.9578052387785797,
+    "passband": {
+     "rms_db": 0.531873440169089,
+     "mean_db": -0.011724311545177628,
+     "max_abs_db": 1.9918349275681078,
+     "n_bins": 323
+    },
+    "lower_third": {
+     "rms_db": 0.5296226476924973,
+     "mean_db": 0.01012985287102639,
+     "max_abs_db": 1.9918349275681078,
+     "n_bins": 107
+    },
+    "middle_third": {
+     "rms_db": 0.3928209802137588,
+     "mean_db": 0.21213999189641378,
+     "max_abs_db": 0.8911090469870332,
+     "n_bins": 108
+    },
+    "upper_third": {
+     "rms_db": 0.6433020094296112,
+     "mean_db": -0.2572404260287489,
+     "max_abs_db": 1.4084281160604988,
+     "n_bins": 108
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 0.5081100471842597,
+     "mean_db": -0.018447997171807368,
+     "max_abs_db": 1.4084281160604988,
+     "n_bins": 263
+    }
+   },
+   "nominal_lambda_file": {
+    "cutoff_per_um": 1.687929701584445,
+    "cutoff_per_mm": 1687.929701584445,
+    "lambda_equivalent_um": 0.6516859078713051,
+    "noise_floor_nm2um2": 0.0027029005966959616,
+    "passband_upper_limit_per_um": 1.6209011733175964,
+    "passband_fraction_of_cutoff": 0.9602895024574012,
+    "passband": {
+     "rms_db": 3.843444065478757,
+     "mean_db": 0.07847002654560409,
+     "max_abs_db": 13.469701215055714,
+     "n_bins": 272
+    },
+    "lower_third": {
+     "rms_db": 2.9350388956956235,
+     "mean_db": -2.862615303496031,
+     "max_abs_db": 5.235311972196305,
+     "n_bins": 90
+    },
+    "middle_third": {
+     "rms_db": 1.638761186229939,
+     "mean_db": -1.410654481357787,
+     "max_abs_db": 2.890798080386002,
+     "n_bins": 91
+    },
+    "upper_third": {
+     "rms_db": 5.740080946821819,
+     "mean_db": 4.476360245479183,
+     "max_abs_db": 13.469701215055714,
+     "n_bins": 91
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 4.03177136240414,
+     "mean_db": 0.952290202291983,
+     "max_abs_db": 13.469701215055714,
+     "n_bins": 212
+    }
+   },
+   "fitted": {
+    "cutoff_per_um": 1.996227717906251,
+    "cutoff_per_mm": 1996.2277179062512,
+    "lambda_equivalent_um": 0.5510393379136815,
+    "noise_floor_nm2um2": 0.0012505919691315505,
+    "passband_upper_limit_per_um": 1.9098318637485405,
+    "passband_fraction_of_cutoff": 0.9567204415694983,
+    "passband": {
+     "rms_db": 0.5057450371467523,
+     "mean_db": -0.012107600218702453,
+     "max_abs_db": 2.0397499577367912,
+     "n_bins": 322
+    },
+    "lower_third": {
+     "rms_db": 0.53090206874242,
+     "mean_db": -0.033252270494429984,
+     "max_abs_db": 2.0397499577367912,
+     "n_bins": 107
+    },
+    "middle_third": {
+     "rms_db": 0.3821364683232607,
+     "mean_db": 0.1832589321994883,
+     "max_abs_db": 0.8777273956904583,
+     "n_bins": 107
+    },
+    "upper_third": {
+     "rms_db": 0.5819571385981792,
+     "mean_db": -0.1847162969709576,
+     "max_abs_db": 1.259567368805012,
+     "n_bins": 108
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 0.47381673577959943,
+     "mean_db": -0.008468039694656667,
+     "max_abs_db": 1.259567368805012,
+     "n_bins": 262
+    },
+    "ratio_to_nominal_0.55": 0.9981138589531255,
+    "ratio_to_nominal_file": 1.1826486115105441
+   }
+  },
+  {
+   "sample": "160nm_50x",
+   "bpra_cell_size_nm": 160.0,
+   "NA": 0.55,
+   "sampling_um": 0.17305188287690834,
+   "wavelength_in_file_um": 0.6516859078713051,
+   "wavelength_assumed_by_dataset_authors_um": 0.55,
+   "bpra_inherent_psd_drop_at_cutoff_db": -2.8666602083845936,
+   "nominal_lambda_0.55": {
+    "cutoff_per_um": 2.0,
+    "cutoff_per_mm": 2000.0,
+    "lambda_equivalent_um": 0.55,
+    "noise_floor_nm2um2": 0.0021314921501368483,
+    "passband_upper_limit_per_um": 1.9156104775571594,
+    "passband_fraction_of_cutoff": 0.9578052387785797,
+    "passband": {
+     "rms_db": 0.5038424660699012,
+     "mean_db": -0.007288459610871744,
+     "max_abs_db": 2.712655724275878,
+     "n_bins": 323
+    },
+    "lower_third": {
+     "rms_db": 0.5914572715022662,
+     "mean_db": -0.026639220044916857,
+     "max_abs_db": 2.712655724275878,
+     "n_bins": 107
+    },
+    "middle_third": {
+     "rms_db": 0.3175491009369387,
+     "mean_db": -0.004350591339139771,
+     "max_abs_db": 0.9175035590591645,
+     "n_bins": 108
+    },
+    "upper_third": {
+     "rms_db": 0.5583915438706976,
+     "mean_db": 0.008945258843718825,
+     "max_abs_db": 2.158994992467907,
+     "n_bins": 108
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 0.4392573757270334,
+     "mean_db": -0.033269105385831735,
+     "max_abs_db": 2.158994992467907,
+     "n_bins": 263
+    }
+   },
+   "nominal_lambda_file": {
+    "cutoff_per_um": 1.687929701584445,
+    "cutoff_per_mm": 1687.929701584445,
+    "lambda_equivalent_um": 0.6516859078713051,
+    "noise_floor_nm2um2": 0.004935458365361932,
+    "passband_upper_limit_per_um": 1.6209011733175964,
+    "passband_fraction_of_cutoff": 0.9602895024574012,
+    "passband": {
+     "rms_db": 3.8664795342629845,
+     "mean_db": 0.05724830144853227,
+     "max_abs_db": 14.127693752425358,
+     "n_bins": 272
+    },
+    "lower_third": {
+     "rms_db": 2.852401418365121,
+     "mean_db": -2.782501094793406,
+     "max_abs_db": 5.8770147395055705,
+     "n_bins": 90
+    },
+    "middle_third": {
+     "rms_db": 1.7220979418703395,
+     "mean_db": -1.5035822223248156,
+     "max_abs_db": 2.8451695365669476,
+     "n_bins": 91
+    },
+    "upper_third": {
+     "rms_db": 5.8027841158813676,
+     "mean_db": 4.426622184142477,
+     "max_abs_db": 14.127693752425358,
+     "n_bins": 91
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 4.093711392704771,
+     "mean_db": 0.8757347143071647,
+     "max_abs_db": 14.127693752425358,
+     "n_bins": 212
+    }
+   },
+   "fitted": {
+    "cutoff_per_um": 2.018019579003092,
+    "cutoff_per_mm": 2018.0195790030918,
+    "lambda_equivalent_um": 0.5450888640750471,
+    "noise_floor_nm2um2": 0.0020756922731107737,
+    "passband_upper_limit_per_um": 1.932946318983016,
+    "passband_fraction_of_cutoff": 0.9578431939386325,
+    "passband": {
+     "rms_db": 0.5653551547789087,
+     "mean_db": -0.01126335712996294,
+     "max_abs_db": 2.4891480482784427,
+     "n_bins": 326
+    },
+    "lower_third": {
+     "rms_db": 0.6167540215958445,
+     "mean_db": 0.17407875992270086,
+     "max_abs_db": 2.4891480482784427,
+     "n_bins": 108
+    },
+    "middle_third": {
+     "rms_db": 0.31982402126029214,
+     "mean_db": 0.11257356067146468,
+     "max_abs_db": 0.761863942955316,
+     "n_bins": 109
+    },
+    "upper_third": {
+     "rms_db": 0.6904808817451041,
+     "mean_db": -0.3187420055890757,
+     "max_abs_db": 1.6448513824297568,
+     "n_bins": 109
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 0.5036706430618619,
+     "mean_db": -0.08588804125589576,
+     "max_abs_db": 1.6448513824297568,
+     "n_bins": 266
+    },
+    "ratio_to_nominal_0.55": 1.009009789501546,
+    "ratio_to_nominal_file": 1.1955590194951806
+   }
+  },
+  {
+   "sample": "240nm_50x",
+   "bpra_cell_size_nm": 240.0,
+   "NA": 0.55,
+   "sampling_um": 0.17305188287690834,
+   "wavelength_in_file_um": 0.6516859078713051,
+   "wavelength_assumed_by_dataset_authors_um": 0.55,
+   "bpra_inherent_psd_drop_at_cutoff_db": -5.330048382533022,
+   "nominal_lambda_0.55": {
+    "cutoff_per_um": 2.0,
+    "cutoff_per_mm": 2000.0,
+    "lambda_equivalent_um": 0.55,
+    "noise_floor_nm2um2": 0.017007139251091305,
+    "passband_upper_limit_per_um": 1.8289312704278762,
+    "passband_fraction_of_cutoff": 0.9144656352139381,
+    "passband": {
+     "rms_db": 0.4943969009668465,
+     "mean_db": -0.010495500916726151,
+     "max_abs_db": 1.8198138577181582,
+     "n_bins": 308
+    },
+    "lower_third": {
+     "rms_db": 0.520537035074265,
+     "mean_db": -0.055035478118171374,
+     "max_abs_db": 1.8198138577181582,
+     "n_bins": 102
+    },
+    "middle_third": {
+     "rms_db": 0.38905257443953783,
+     "mean_db": -0.23197727373866048,
+     "max_abs_db": 0.9411301409924748,
+     "n_bins": 103
+    },
+    "upper_third": {
+     "rms_db": 0.5578725250934422,
+     "mean_db": 0.2550938221435325,
+     "max_abs_db": 1.791971140042469,
+     "n_bins": 103
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 0.4754315714063824,
+     "mean_db": -0.04091710249348269,
+     "max_abs_db": 1.791971140042469,
+     "n_bins": 248
+    }
+   },
+   "nominal_lambda_file": {
+    "cutoff_per_um": 1.687929701584445,
+    "cutoff_per_mm": 1687.929701584445,
+    "lambda_equivalent_um": 0.6516859078713051,
+    "noise_floor_nm2um2": 0.028346641853847204,
+    "passband_upper_limit_per_um": 1.5631150352314076,
+    "passband_fraction_of_cutoff": 0.9260545825836971,
+    "passband": {
+     "rms_db": 2.8548667508567855,
+     "mean_db": 0.05063801786307063,
+     "max_abs_db": 8.918384418554282,
+     "n_bins": 262
+    },
+    "lower_third": {
+     "rms_db": 2.165794573694944,
+     "mean_db": -2.108780706946899,
+     "max_abs_db": 4.2816106650125585,
+     "n_bins": 87
+    },
+    "middle_third": {
+     "rms_db": 1.4087271804534447,
+     "mean_db": -1.2264100162607945,
+     "max_abs_db": 2.4054249587582377,
+     "n_bins": 87
+    },
+    "upper_third": {
+     "rms_db": 4.203122067537092,
+     "mean_db": 3.448054018172658,
+     "max_abs_db": 8.918384418554282,
+     "n_bins": 88
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 3.0180104125782257,
+     "mean_db": 0.7041323348450972,
+     "max_abs_db": 8.918384418554282,
+     "n_bins": 202
+    }
+   },
+   "fitted": {
+    "cutoff_per_um": 2.059213640778419,
+    "cutoff_per_mm": 2059.213640778419,
+    "lambda_equivalent_um": 0.5341844955845284,
+    "noise_floor_nm2um2": 0.015921337928430594,
+    "passband_upper_limit_per_um": 1.8751601808968272,
+    "passband_fraction_of_cutoff": 0.9106195412477861,
+    "passband": {
+     "rms_db": 0.5381198025586355,
+     "mean_db": -0.030758760682920706,
+     "max_abs_db": 1.7867925901369641,
+     "n_bins": 316
+    },
+    "lower_third": {
+     "rms_db": 0.6504965084882534,
+     "mean_db": 0.366628736165451,
+     "max_abs_db": 1.7867925901369641,
+     "n_bins": 105
+    },
+    "middle_third": {
+     "rms_db": 0.2668195510204075,
+     "mean_db": -0.04449308375896309,
+     "max_abs_db": 0.6931529549829756,
+     "n_bins": 105
+    },
+    "upper_third": {
+     "rms_db": 0.611212168518588,
+     "mean_db": -0.4107925648913602,
+     "max_abs_db": 1.3220368077607576,
+     "n_bins": 106
+    },
+    "r0_band_0.4_to_limit": {
+     "rms_db": 0.45290981472859543,
+     "mean_db": -0.1743930194917592,
+     "max_abs_db": 1.3220368077607576,
+     "n_bins": 256
+    },
+    "ratio_to_nominal_0.55": 1.0296068203892095,
+    "ratio_to_nominal_file": 1.2199641009015085
+   }
+  }
+ ],
+ "summary": {
+  "fitted_cutoff_over_nominal_0p55_mean": 1.0122434896146268,
+  "fitted_cutoff_over_nominal_0p55_sd": 0.015993569561535432,
+  "fitted_cutoff_over_nominal_file_mean": 1.1993905773024112,
+  "passband_rms_db_nominal_0p55": [
+   0.531873440169089,
+   0.5038424660699012,
+   0.4943969009668465
+  ],
+  "passband_rms_db_fitted": [
+   0.5057450371467523,
+   0.5653551547789087,
+   0.5381198025586355
+  ]
+ }
+}

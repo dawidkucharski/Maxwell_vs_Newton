@@ -1,0 +1,236 @@
+{
+ "optimum": {
+  "NA": 0.9,
+  "wavelength_nm": 400.0,
+  "noise_multiplier": 0.1,
+  "sweep_value": 0.8243806761055529,
+  "as_simulated": {
+   "equivalence_fraction": 0.8243806761055529,
+   "bins_in_domain": 60671,
+   "non_equivalent_bins": 10655,
+   "by_band_mm": {
+    "0-20": {
+     "bins_in_domain": 9,
+     "non_equivalent": 0,
+     "share_of_non_equivalent": 0.0,
+     "non_equivalent_fraction_of_band": 0.0,
+     "median_power_ratio_stylus": 0.8039171298451447,
+     "median_power_ratio_optical": 1.3754912936329824,
+     "median_difference_db": -2.0229029935030907
+    },
+    "20-200": {
+     "bins_in_domain": 1236,
+     "non_equivalent": 0,
+     "share_of_non_equivalent": 0.0,
+     "non_equivalent_fraction_of_band": 0.0,
+     "median_power_ratio_stylus": 0.9945405577921549,
+     "median_power_ratio_optical": 0.9248996886396412,
+     "median_difference_db": 0.2982273940887417
+    },
+    "200-640": {
+     "bins_in_domain": 11516,
+     "non_equivalent": 470,
+     "share_of_non_equivalent": 0.044110746128578134,
+     "non_equivalent_fraction_of_band": 0.04081278221604724,
+     "median_power_ratio_stylus": 0.9647966988978887,
+     "median_power_ratio_optical": 0.820248122286682,
+     "median_difference_db": 0.6956247382895707
+    },
+    "640-1280": {
+     "bins_in_domain": 35790,
+     "non_equivalent": 6805,
+     "share_of_non_equivalent": 0.6386672923510089,
+     "non_equivalent_fraction_of_band": 0.1901369097513272,
+     "median_power_ratio_stylus": 1.0327187448965296,
+     "median_power_ratio_optical": 0.876919822109996,
+     "median_difference_db": 0.6029865558085493
+    },
+    "1280+": {
+     "bins_in_domain": 12120,
+     "non_equivalent": 3380,
+     "share_of_non_equivalent": 0.31722196152041293,
+     "non_equivalent_fraction_of_band": 0.27887788778877887,
+     "median_power_ratio_stylus": 1.4455716360874264,
+     "median_power_ratio_optical": 1.6651859342564268,
+     "median_difference_db": -0.4684413185019956
+    }
+   }
+  },
+  "levelled": {
+   "equivalence_fraction": 0.8242323350529908,
+   "bins_in_domain": 60671,
+   "non_equivalent_bins": 10664,
+   "by_band_mm": {
+    "0-20": {
+     "bins_in_domain": 9,
+     "non_equivalent": 9,
+     "share_of_non_equivalent": 0.0008439609902475618,
+     "non_equivalent_fraction_of_band": 1.0,
+     "median_power_ratio_stylus": 0.974052142555581,
+     "median_power_ratio_optical": 2.2902322957598207,
+     "median_difference_db": -3.5506490157119424
+    },
+    "20-200": {
+     "bins_in_domain": 1236,
+     "non_equivalent": 0,
+     "share_of_non_equivalent": 0.0,
+     "non_equivalent_fraction_of_band": 0.0,
+     "median_power_ratio_stylus": 0.9953470539623339,
+     "median_power_ratio_optical": 0.9249440012741567,
+     "median_difference_db": 0.2982273994246079
+    },
+    "200-640": {
+     "bins_in_domain": 11516,
+     "non_equivalent": 470,
+     "share_of_non_equivalent": 0.044073518379594896,
+     "non_equivalent_fraction_of_band": 0.04081278221604724,
+     "median_power_ratio_stylus": 0.9647966989564891,
+     "median_power_ratio_optical": 0.8202481256459899,
+     "median_difference_db": 0.6956247382347878
+    },
+    "640-1280": {
+     "bins_in_domain": 35790,
+     "non_equivalent": 6805,
+     "share_of_non_equivalent": 0.6381282820705176,
+     "non_equivalent_fraction_of_band": 0.1901369097513272,
+     "median_power_ratio_stylus": 1.0327187448960493,
+     "median_power_ratio_optical": 0.8769198220029304,
+     "median_difference_db": 0.6029865557623908
+    },
+    "1280+": {
+     "bins_in_domain": 12120,
+     "non_equivalent": 3380,
+     "share_of_non_equivalent": 0.3169542385596399,
+     "non_equivalent_fraction_of_band": 0.27887788778877887,
+     "median_power_ratio_stylus": 1.44557163608813,
+     "median_power_ratio_optical": 1.6651859342567377,
+     "median_difference_db": -0.46844131850322657
+    }
+   }
+  },
+  "share_of_non_equivalent_above_640_mm": 0.9558892538714219,
+  "optical_row_offsets": {
+   "rows": 256,
+   "rows_offset_by_half_wavelength": 3,
+   "largest_row_offset_nm": 199.08040540565545,
+   "half_wavelength_nm": 200.00000000000003
+  }
+ },
+ "baseline": {
+  "NA": 0.55,
+  "wavelength_nm": 550.0,
+  "noise_multiplier": 1.0,
+  "sweep_value": 0.20810705342915678,
+  "as_simulated": {
+   "equivalence_fraction": 0.20810705342915678,
+   "bins_in_domain": 61502,
+   "non_equivalent_bins": 48703,
+   "by_band_mm": {
+    "0-20": {
+     "bins_in_domain": 9,
+     "non_equivalent": 0,
+     "share_of_non_equivalent": 0.0,
+     "non_equivalent_fraction_of_band": 0.0,
+     "median_power_ratio_stylus": 0.8039171298451447,
+     "median_power_ratio_optical": 0.9705734801440551,
+     "median_difference_db": -0.9395308471537854
+    },
+    "20-200": {
+     "bins_in_domain": 1236,
+     "non_equivalent": 2,
+     "share_of_non_equivalent": 4.1065232121224566e-05,
+     "non_equivalent_fraction_of_band": 0.0016181229773462784,
+     "median_power_ratio_stylus": 0.9945405577921549,
+     "median_power_ratio_optical": 0.8963633431747421,
+     "median_difference_db": 0.4546422367050714
+    },
+    "200-640": {
+     "bins_in_domain": 11506,
+     "non_equivalent": 3864,
+     "share_of_non_equivalent": 0.07933802845820585,
+     "non_equivalent_fraction_of_band": 0.33582478706761687,
+     "median_power_ratio_stylus": 0.9649866207092783,
+     "median_power_ratio_optical": 1.351792249007424,
+     "median_difference_db": -1.4386694196980918
+    },
+    "640-1280": {
+     "bins_in_domain": 36382,
+     "non_equivalent": 32757,
+     "share_of_non_equivalent": 0.6725869042974766,
+     "non_equivalent_fraction_of_band": 0.9003628167775274,
+     "median_power_ratio_stylus": 1.0206809249444881,
+     "median_power_ratio_optical": 5.090138541784427,
+     "median_difference_db": -6.258275755984036
+    },
+    "1280+": {
+     "bins_in_domain": 12369,
+     "non_equivalent": 12080,
+     "share_of_non_equivalent": 0.2480340020121964,
+     "non_equivalent_fraction_of_band": 0.976635136227666,
+     "median_power_ratio_stylus": 1.378442784667295,
+     "median_power_ratio_optical": 7.936845598163799,
+     "median_difference_db": -7.342845190912843
+    }
+   }
+  },
+  "levelled": {
+   "equivalence_fraction": 0.20810028616024975,
+   "bins_in_domain": 61504,
+   "non_equivalent_bins": 48705,
+   "by_band_mm": {
+    "0-20": {
+     "bins_in_domain": 9,
+     "non_equivalent": 0,
+     "share_of_non_equivalent": 0.0,
+     "non_equivalent_fraction_of_band": 0.0,
+     "median_power_ratio_stylus": 0.974052142555581,
+     "median_power_ratio_optical": 0.9835350709333207,
+     "median_difference_db": -0.014039012224828791
+    },
+    "20-200": {
+     "bins_in_domain": 1236,
+     "non_equivalent": 2,
+     "share_of_non_equivalent": 4.106354583718304e-05,
+     "non_equivalent_fraction_of_band": 0.0016181229773462784,
+     "median_power_ratio_stylus": 0.9953470539623339,
+     "median_power_ratio_optical": 0.8963637789712389,
+     "median_difference_db": 0.4582654225683178
+    },
+    "200-640": {
+     "bins_in_domain": 11506,
+     "non_equivalent": 3864,
+     "share_of_non_equivalent": 0.07933477055743764,
+     "non_equivalent_fraction_of_band": 0.33582478706761687,
+     "median_power_ratio_stylus": 0.9649866207154129,
+     "median_power_ratio_optical": 1.351792249265399,
+     "median_difference_db": -1.4386694204051207
+    },
+    "640-1280": {
+     "bins_in_domain": 36384,
+     "non_equivalent": 32759,
+     "share_of_non_equivalent": 0.6726003490401397,
+     "non_equivalent_fraction_of_band": 0.9003682937554969,
+     "median_power_ratio_stylus": 1.02067715081394,
+     "median_power_ratio_optical": 5.090100579666089,
+     "median_difference_db": -6.258637049047992
+    },
+    "1280+": {
+     "bins_in_domain": 12369,
+     "non_equivalent": 12080,
+     "share_of_non_equivalent": 0.24802381685658556,
+     "non_equivalent_fraction_of_band": 0.976635136227666,
+     "median_power_ratio_stylus": 1.3784427846672276,
+     "median_power_ratio_optical": 7.9368455981639086,
+     "median_difference_db": -7.3428451909026435
+    }
+   }
+  },
+  "share_of_non_equivalent_above_640_mm": 0.920620906309673,
+  "optical_row_offsets": {
+   "rows": 256,
+   "rows_offset_by_half_wavelength": 0,
+   "largest_row_offset_nm": 6.4514168287812685,
+   "half_wavelength_nm": 275.0
+  }
+ }
+}
